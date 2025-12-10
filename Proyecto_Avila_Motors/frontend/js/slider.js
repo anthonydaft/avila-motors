@@ -1,21 +1,65 @@
-let index = 0;
+document.addEventListener('DOMContentLoaded', function() {
+    // 1. Obtener todos los elementos necesarios
+    const slides = document.querySelectorAll('.slide');
+    const dots = document.querySelectorAll('.dot');
+    const slideText = document.querySelector('.slide-text');
+    let currentSlide = 0; // Índice del slide actual
 
-function cambiarSlide() {
-    const slides = document.querySelectorAll(".slide");
-    const puntos = document.querySelectorAll(".punto");
+    // 2. Función para mostrar un slide específico
+    function showSlide(index) {
+        // Lógica de bucle y actualización de índice
+        if (index >= slides.length) {
+            currentSlide = 0;
+        } else if (index < 0) {
+            currentSlide = slides.length - 1;
+        } else {
+            currentSlide = index;
+        }
 
-    // Quitar activos
-    slides.forEach(s => s.classList.remove("active"));
-    puntos.forEach(p => p.classList.remove("activo"));
+        // Remover 'active' de todos y añadirlo al actual
+        slides.forEach(slide => slide.classList.remove('active'));
+        dots.forEach(dot => dot.classList.remove('active'));
+        
+        // Solo si el slide existe
+        if (slides[currentSlide]) {
+             slides[currentSlide].classList.add('active');
+             dots[currentSlide].classList.add('active');
+        }
 
-    // Avanzar
-    index++;
-    if (index >= slides.length) index = 0;
+        // Actualizar el texto dinámico
+        const textContent = slides[currentSlide].getAttribute('data-text');
+        if (slideText) {
+             slideText.textContent = textContent;
+        }
+    }
 
-    // Activar slide y punto actual
-    slides[index].classList.add("active");
-    puntos[index].classList.add("activo");
-}
+    // 3. Configurar eventos de click (para la navegación manual)
+    dots.forEach((dot, index) => {
+        dot.addEventListener('click', () => {
+            showSlide(index);
+            resetAutoSlide(); 
+        });
+    });
 
-// Cambia cada 3 segundos
-setInterval(cambiarSlide, 3000);
+    // 4. Implementación del Autoplay (Cambio Automático)
+    let slideInterval;
+    const intervalTime = 5000; // 5 segundos
+
+    function startAutoSlide() {
+        // Esta línea es la que ejecuta el cambio cada 5 segundos
+        slideInterval = setInterval(() => {
+            showSlide(currentSlide + 1);
+        }, intervalTime);
+    }
+
+    function resetAutoSlide() {
+        clearInterval(slideInterval);
+        startAutoSlide();
+    }
+
+    // 5. Inicializar y empezar el Autoplay
+    if (slides.length > 0) {
+        showSlide(currentSlide); 
+        startAutoSlide(); 
+    }
+});

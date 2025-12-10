@@ -13,29 +13,29 @@
 </head>
 <body>
 
-    <!-- ======= MENÚ SUPERIOR ======= -->
-    <header class="navbar">
-       <div class="logo">
-        <a href="index.html">
-  <img src="img/Kratos.png" alt="Ávila Motors Logo">
-</a>
-        <nav>
-            <ul>
-                <li><a href="#"style="color:#ff4d4d;">Inicio</a></li>
-                <li><a href="nosotros.html" >Nosotros</a></li>
-                <li><a href="servicios1.html">Servicios</a></li>
-                <li><a href="productos1.html">Productos</a></li>
-                <li><a href="contacto.html">Contáctenos</a></li>
-                <li><a href="equipo.html">Equipo</a></li>
-            </ul>
-        </nav>
+ <header class="navbar">
+    <div class="logo">
+      <a href="index.html">
+        <img src="img/Kratos.png" alt="Ávila Motors Logo">
+      </a>
+   </div>
 
-        <div class="whatsapp">
-            
-           <a href="https://wa.me/950635988" target="_blank"><i class="fa-brands fa-whatsapp"></i></a>
-            <span>Agenda tu cita</span>
-        </div>
-    </header>
+   <nav>
+        <ul>
+            <li><a href="#" class="active-link">Inicio</a></li>
+            <li><a href="nosotros.html">Nosotros</a></li>
+            <li><a href="servicios1.html">Servicios</a></li>
+            <li><a href="productos1.html">Productos</a></li>
+            <li><a href="contacto.html">Contáctenos</a></li>
+            <li><a href="equipo.html">Equipo</a></li>
+        </ul>
+    </nav>
+
+    <div class="whatsapp">
+        <a href="https://wa.me/950635988" target="_blank"><i class="fa-brands fa-whatsapp"></i></a>
+        <span>Agenda tu cita</span>
+    </div>
+</header>
 
     <!-- ======= ICONOS LATERALES ======= -->
     <div class="redes-sociales">
@@ -44,45 +44,67 @@
         <a href="https://www.facebook.com" target="_blank"><i class="fa-brands fa-facebook"></i></a>
     </div>
 
-    <!-- ======= SLIDER ======= -->
-    <section class="slider">
+<section class="slider">
+  
+  <div class="slide active" data-text="Primer Video: Alto rendimiento">
+    <video class="slide-video" autoplay muted loop playsinline src="videos/anima.mp4"></video>
+    <div class="contenido">
+      <h1>BIENVENIDO A<br>ÁVILA MOTORS</h1>
+      <a href="nosotros.html" class="btn">Ver mas</a>
+    </div>
+  </div>
 
-        <!-- SLIDE 1 -->
-        <div class="slide active" style="background-image: url('slide1.jpg');">
-            <div class="contenido">
-                <h1>BIENVENIDO A<br>LOS SERVICIOS</h1>
-                <a href="#" class="btn">Ver más</a>
+  <div class="slide" data-text="Segundo Video: SERVICIO DE MECÁNICA DE MOTORES ">
+    <video class="slide-video" muted loop playsinline src="videos/video1.mp4"></video>
+    <div class="contenido">
+      <h1>SERVICIO DE <br> MECÁNICA DE MOTORES</h1>
+      <a href="servicios1.html" class="btn">Ver Servicio</a>
+    </div>
+  </div>
 
-                <!-- Puntos -->
-                <div class="puntos">
-                    <span class="punto activo"></span>
-                    <span class="punto"></span>
-                    <span class="punto"></span>
-                    <span class="punto"></span>
-                </div>
-            </div>
-        </div>
+  <div class="slide" data-text="Tercer Video: servicio de afinamiento electrónico">
+    <video class="slide-video" muted loop playsinline src="videos/video3.mp4"></video>
+    <div class="contenido">
+      <h1>SERVICIO DE <br> AFINAMIENTO ELECTRONICO</h1>
+      <a href="servicios2.html" class="btn">Ver Servicio</a>
+    </div>
+  </div>
 
-        <!-- SLIDE 2 -->
-        <div class="slide" style="background-image: url('slide2.jpg');"></div>
+  <div class="slide" data-text="cuarto Video: ">
+     <video class="slide-video" muted loop playsinline src="videos/video3.mp4"></video>
+     <div class="contenido">
+     <h1>DIAGNOSTICO<br>ELECTRONICO </h1>
+     <a href="servicios3.html" class="btn">Ver Servicio</a>
+  </div>
+  </div>
 
-        <!-- SLIDE 3 -->
-        <div class="slide" style="background-image: url('slide3.jpg');"></div>
-
-        <!-- SLIDE 4 -->
-        <div class="slide" style="background-image: url('slide4.jpg');"></div>
-
-    </section>
+  <div class="slide" data-text="Tercer Video: Nuestro equipo">
+     <video class="slide-video" muted loop playsinline src="videos/video3.mp4"></video>
+     <div class="contenido">
+     <h1>SERVICIO DE <br> MECÁNICA DE MOTORES</h1>
+     <a href="servicios4.html" class="btn">Ver Servicio</a>
+  </div>
+  </div>
+  <div class="dot-navigation">
+    <span class="dot active" data-index="0"></span>
+    <span class="dot" data-index="1"></span>
+    <span class="dot" data-index="2"></span>
+    <span class="dot" data-index="3"></span>
+    <span class="dot" data-index="4"></span>
+  </div>
+  
+  <div class="slide-text">Texto para slide 1</div>
+</section>
 
     <!-- ======= PIE DE PÁGINA ======= -->
     <footer>
         <p>contactenos.jorgegenni@gmail.com<br>
         ubicación: URB. Mariscal Cáceres 7 Intermedio Mz lote 4</p>
-        <p>© 2025 Ávila Motors<br>Grupo DEW_Equipo N°1</p>
+        <p>© 2025 Ávila Motors<br>Grupo DEW Equipo N°1</p>
     </footer>
 
     <!-- Tu JavaScript del slider -->
-    <script src="slider.js"></script>
+    <script src="js/slider.js"></script>
 
 </body>
 </html>

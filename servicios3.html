@@ -1,102 +1,124 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Ávila Motors - Servicios</title>
-
-  <!-- Íconos -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-
-  <!-- Archivo CSS -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ávila Motors - Diagnóstico electrónico</title>
+  <link rel="icon" href="img/Kratos.png">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600&amp;family=Barlow+Condensed:wght@700&amp;display=swap">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
   <link rel="stylesheet" href="css/style.css">
-  <link rel="stylesheet" href="css/servicio.css">
 </head>
 <body>
+  <a class="saltar-contenido" href="#contenido">Saltar al contenido</a>
 
-  <!-- ======== NAVBAR ======== -->
-  <header>
-    <div class="logo">
-      <img src="img/Kratos.png" alt="Ávila Motors Logo">
-    </div>
+  <!-- Fondo -->
+  <div class="fondo" aria-hidden="true">
+    <video src="videos/animacion6.mp4" autoplay loop muted playsinline></video>
+  </div>
 
-    <nav>
-      <ul>
-        <li><a href="inicio.html">Inicio</a></li>
-        <li><a href="nosotros.html">Nosotros</a></li>
-        <li><a href="servicios1.html" style="color:#ff4d4d;">Servicios</a></li>
-        <li><a href="productos1.html">Productos</a></li>
-        <li><a href="contacto.html">Contáctenos</a></li>
-        <li><a href="equipo.html">Equipo</a></li>
-      </ul>
-    </nav>
-
-    <div class="whatsapp">
-      
-      <a href="https://wa.me/51950635988" target="_blank">
-        <i class="fa-brands fa-whatsapp"></i>
+  <!-- Encabezado -->
+  <header class="encabezado">
+    <div class="contenedor encabezado-barra">
+      <a class="logo" href="index.html">
+        <img src="img/Kratos.png" alt="Ávila Motors, inicio">
       </a>
-      <span>Agenda tu cita</span>
+
+      <button class="menu-boton" type="button" aria-controls="menu" aria-expanded="false" aria-label="Abrir menú">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="menu" id="menu" aria-label="Principal">
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="nosotros.html">Nosotros</a></li>
+          <li><a href="servicios1.html" aria-current="page">Servicios</a></li>
+          <li><a href="productos1.html">Productos</a></li>
+          <li><a href="contacto.html">Contáctenos</a></li>
+          <li><a href="equipo.html">Equipo</a></li>
+        </ul>
+        <a class="boton" href="https://wa.me/51950635988" target="_blank" rel="noopener">
+          <i class="fa-brands fa-whatsapp"></i> Agenda tu cita
+        </a>
+      </nav>
     </div>
   </header>
 
-  <!-- ======== SECCIÓN: SERVICIOS ======== -->
-  <section class="servicios-container">
-    <video class="video-background" autoplay muted loop playsinline>
-      <source src="videos/animacion6.mp4" type="video/mp4">
-      
-    </video>
+  <!-- Contenido -->
+  <main id="contenido">
+    <div class="portada">
+      <div class="contenedor">
+        <h1>Nuestros servicios</h1>
+      </div>
+    </div>
 
-    <h1 style="text-align:center; margin-bottom:40px; border-radius: 10px; font-size:45px; color:rgb(255, 255, 255);  background-color: rgba(0, 0, 0, 0.4);">Nuestros Servicios</h1>
+    <section class="contenedor seccion">
+      <div class="servicio dos-columnas">
+        <div class="servicio-imagen">
+          <img src="img/servicio4.png" alt="Diagnóstico electrónico">
+        </div>
 
-
-    <div class="servicio">
-
-      <!-- LADO IZQUIERDO: IMAGEN / VIDEO -->
-      <div class="servicio-media">
-        <img src="img/servicio4.png" alt="Servicio 1" id="mediaElemento">
+        <div class="servicio-detalle">
+          <h2>Diagnóstico electrónico</h2>
+          <ul>
+            <li>
+              El diagnóstico electrónico es un servicio de prevención especializado que se realiza en todos
+              los componentes vinculados al sistema de gestión electrónica del motor. Su principal objetivo
+              es asegurar que el vehículo se mantenga en las mejores condiciones de funcionamiento posible,
+              garantizando un rendimiento óptimo y una mayor eficiencia.
+            </li>
+          </ul>
+          <a class="boton" href="https://wa.me/51950635988" target="_blank" rel="noopener">Agendar este servicio</a>
+        </div>
       </div>
 
-      <!-- LADO DERECHO: INFORMACIÓN -->
-      <div class="servicio-info">
-        <h2 id="tituloServicio">DIAGNOSTICO ELECTRONICO</h2>
-        <p id="descripcionServicio">
-          El diagnostico electrónico es un servicio de prevencion especializado que se 
-          realiza en todos los componentes vinculados al sistema de gestión electrónica del motor. 
-          Su principal objetivo es asegurar que el vehículo se mantenga en las mejores condiciones de funcionamiento posible, garantizando un rendimiento óptimo y una mayor eficiencia.
+      <nav class="paginacion" aria-label="Servicios">
+        <a href="servicios1.html">1</a>
+        <a href="servicios2.html">2</a>
+        <a href="servicios3.html" aria-current="page">3</a>
+        <a href="servicios4.html">4</a>
+      </nav>
+    </section>
+  </main>
 
+  <!-- Pie de página -->
+  <footer class="pie">
+    <div class="contenedor pie-columnas">
+      <div>
+        <h2>Horario</h2>
+        <p>8:00 a.m. – 5:00 p.m.</p>
+      </div>
+
+      <div>
+        <h2>Contacto</h2>
+        <p>
+          <a href="mailto:avilamotors.taller1@gmail.com">avilamotors.taller1@gmail.com</a><br>
+          Jr. Intermedio Mz. Q1 lote 4, Urb. Mariscal Cáceres, San Juan de Lurigancho
         </p>
       </div>
 
+      <div>
+        <h2>Síguenos</h2>
+        <p class="redes">
+          <a href="https://www.facebook.com/share/1FY2UwHCfM/" target="_blank" rel="noopener" aria-label="Facebook">
+            <i class="fa-brands fa-facebook"></i>
+          </a>
+          <a href="https://www.tiktok.com/@avilamotors_" target="_blank" rel="noopener" aria-label="TikTok">
+            <i class="fa-brands fa-tiktok"></i>
+          </a>
+          <a href="https://www.instagram.com/avilamotorsperu?igsh=aDVmYWh1dXBrdjA3" target="_blank" rel="noopener" aria-label="Instagram">
+            <i class="fa-brands fa-instagram"></i>
+          </a>
+        </p>
+      </div>
+
+      <p class="derechos">© 2025 Ávila Motors · Grupo DEW N°1 · <a href="login.html">Iniciar sesión</a></p>
     </div>
-
-    <!-- CONTROLES -->
-    <div class="servicio-controles">
-      <button id="btnAnterior"> Anterior</button>
-      <button id="btnSiguiente">Siguiente </button>
-    </div>
-
-  </section>
-
-  <!-- ======== REDES SOCIALES ======== -->
-  <section class="social-section">
-    <div class="social">
-      <a href="https://www.facebook.com/share/1FY2UwHCfM/"><i class="fa-brands fa-facebook"></i></a>
-      <a href="https://www.tiktok.com/@avilamotors_"><i class="fa-brands fa-tiktok"></i></a>
-      <a href="https://www.instagram.com/avilamotorsperu?igsh=aDVmYWh1dXBrdjA3"><i class="fa-brands fa-instagram"></i></a>
-    </div>
-    <p>Avila Motors oficial</p>
-    <p>Horario:</p>
-    <p>8:00 AM-5:00 PM</p>
-  </section>
-
-  <!-- ======== FOOTER ======== -->
-  <footer>
-    <p>contactenos: <a href="mailto:avilamotors.taller1@gmail.com">avilamotors.taller1@gmail.com</a></p>
-    <p>ubicacion: URB. Mariscal Cáceres 7 de Intermedio Mz.Q1 lote 4</p>
-    <p>© 2025 Ávila Motors<br>Grupo DEW N°1</p>
   </footer>
-  <script src="js/servicios.js"></script>
-  <script src="js/anima.js"></script>
- </body>
+
+  <script src="js/menu.js"></script>
+  <script src="js/animaciones.js"></script>
+</body>
 </html>

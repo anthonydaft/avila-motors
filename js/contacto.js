@@ -1,12 +1,12 @@
-// GitHub Pages no procesa formularios: el mensaje se envía por WhatsApp,
-// igual que las consultas de productos (js/compra.js).
-document.querySelector("form[name='contacto']").addEventListener("submit", e => {
-    e.preventDefault();
+// Envía el formulario de contacto por WhatsApp (necesita js/whatsapp.js)
 
-    const datos = new FormData(e.target);
-    const mensaje = `Hola, soy ${datos.get("Nombre")} ${datos.get("Apellido")} ` +
-                    `(${datos.get("Correo")}).\n${datos.get("Mensaje")}`;
+const formularioContacto = document.querySelector(".formulario-contacto");
 
-    window.open("https://api.whatsapp.com/send?phone=51950635988&text=" +
-                encodeURIComponent(mensaje), "_blank");
+formularioContacto.addEventListener("submit", (evento) => {
+  evento.preventDefault();
+
+  const datos = new FormData(formularioContacto);
+  const nombreCompleto = `${datos.get("nombre")} ${datos.get("apellido")}`;
+
+  abrirWhatsApp(`Hola, soy ${nombreCompleto} (${datos.get("correo")}).\n${datos.get("mensaje")}`);
 });

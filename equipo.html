@@ -1,125 +1,130 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Ávila Motors - Equipo</title>
-
-  <!-- Íconos -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-
-  <!-- Archivo CSS -->
+  <link rel="icon" href="img/Kratos.png">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600&amp;family=Barlow+Condensed:wght@700&amp;display=swap">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
   <link rel="stylesheet" href="css/style.css">
-  <link rel="stylesheet" href="css/equipo.css">
 </head>
 <body>
+  <a class="saltar-contenido" href="#contenido">Saltar al contenido</a>
 
-  <!-- ======== NAVBAR SUPERIOR ======== -->
-  <header>
-    <div class="logo">
-      <img src="img/Kratos.png" alt="Ávila Motors Logo">
-    </div>
-
-    <nav>
-      <ul>
-        <li><a href="inicio.html">Inicio</a></li>
-        <li><a href="nosotros.html">Nosotros</a></li>
-        <li><a href="servicios1.html">Servicios</a></li>
-        <li><a href="productos1.html">Productos</a></li>
-        <li><a href="contacto.html">Contáctenos</a></li>
-        <li><a href="equipo.html" style="color:#ff4d4d;">Equipo</a></li>
-      </ul>
-    </nav>
-
-    <div class="whatsapp">
-      <a href="https://wa.me/51950635988" target="_blank"><i class="fa-brands fa-whatsapp"></i></a>
-      <span>Agenda tu cita</span>
-    </div>
-  </header>
-
-<!-- ======== SECCIÓN DE EQUIPO ======== -->
-<section class="team-section">
-    <div class="video-bg">
-    <video src="videos/caballo.mp4" autoplay muted loop playsinline></video>
+  <!-- Fondo -->
+  <div class="fondo" aria-hidden="true">
+    <video src="videos/caballo.mp4" autoplay loop muted playsinline></video>
   </div>
-  <header class="team-header">
-    <h1>NUESTRO EQUIPO</h1>
+
+  <!-- Encabezado -->
+  <header class="encabezado">
+    <div class="contenedor encabezado-barra">
+      <a class="logo" href="index.html">
+        <img src="img/Kratos.png" alt="Ávila Motors, inicio">
+      </a>
+
+      <button class="menu-boton" type="button" aria-controls="menu" aria-expanded="false" aria-label="Abrir menú">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="menu" id="menu" aria-label="Principal">
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="nosotros.html">Nosotros</a></li>
+          <li><a href="servicios1.html">Servicios</a></li>
+          <li><a href="productos1.html">Productos</a></li>
+          <li><a href="contacto.html">Contáctenos</a></li>
+          <li><a href="equipo.html" aria-current="page">Equipo</a></li>
+        </ul>
+        <a class="boton" href="https://wa.me/51950635988" target="_blank" rel="noopener">
+          <i class="fa-brands fa-whatsapp"></i> Agenda tu cita
+        </a>
+      </nav>
+    </div>
   </header>
 
-  <ul class="team-container">
-    <li class="team-card">
-      <figure class="img-box">
-        <img src="img/Fotos_Equipo/Salazar.jpg" alt="Salazar Avila Javier Anthony">
-      </figure>
-      <article class="content">
-        <h3>Salazar Avila Javier Anthony</h3>
-        <p>Se encargó de las animaciones y adaptaciones a otras plataformas.</p>
-      </article>
-    </li>
-
-    <li class="team-card">
-      <figure class="img-box">
-        <img src="img/Fotos_Equipo/Tito.jpg" alt="Tito Gutierrez Rafael Emilio">
-      </figure>
-      <article class="content">
-        <h3>Tito Gutierrez Rafael Emilio</h3>
-        <p>Se encargó del diseño para celular (Responsive).</p>
-      </article>
-    </li>
-
-    <li class="team-card">
-      <figure class="img-box">
-        <img src="img/Fotos_Equipo/Gonzales.jpg" alt="González Salcedo Jerela">
-      </figure>
-      <article class="content">
-        <h3>González Salcedo Jerela</h3>
-        <p>Se encargó del diseño de 'Nosotros' y 'Contacto'.</p>
-      </article>
-    </li>
-
-    <li class="team-card">
-      <figure class="img-box">
-        <img src="img/Fotos_Equipo/Jairo.jpg" alt="Marchand Martinez Jairo">
-      </figure>
-      <article class="content">
-        <h3>Marchand Martinez Jairo</h3>
-        <p>Se encargó de la portada, nombres, precios y diseños de productos.</p>
-      </article>
-    </li>
-
-    <li class="team-card">
-      <figure class="img-box">
-        <img src="img/Fotos_Equipo/Sara.jpg" alt="Flores Saenz Sara Salome">
-      </figure>
-      <article class="content">
-        <h3>Flores Saenz Sara Salome</h3>
-        <p>Se encargó del diseño Frontend general.</p>
-      </article>
-    </li>
-  </ul>
-</section>
-
-  <!-- ======== REDES SOCIALES ======== -->
-  <section class="social-section">
-    <div class="social">
-            <a href="https://www.facebook.com/share/1FY2UwHCfM/"><i class="fa-brands fa-facebook"></i></a>
-            <a href="https://www.tiktok.com/@avilamotors_"><i class="fa-brands fa-tiktok"></i></a>
-            <a href="https://www.instagram.com/avilamotorsperu?igsh=aDVmYWh1dXBrdjA3"><i class="fa-brands fa-instagram"></i></a>
+  <!-- Contenido -->
+  <main id="contenido">
+    <div class="portada">
+      <div class="contenedor">
+        <h1>Nuestro equipo</h1>
+      </div>
     </div>
-    <p>Avila Motors oficial</p>
-        <p>Horario:</p>
-    <p>8:00 AM-5:00 PM</p>
-  </section>
 
-  <!-- ======== FOOTER ======== -->
-  <footer>
-     <p>contactenos: <a style="color:rgb(255, 255, 255)" href="mailto:avilamotors.taller1@gmail.com">avilamotors.taller1@gmail.com</a></p>
-    <p>ubicacion: URB. Mariscal Cáceres 7 de Intermedio Mz.Q1 lote 4</p>
-    <p>© 2025 Ávila Motors<br>Grupo DEW N°1</p>
+    <section class="contenedor seccion">
+      <div class="tarjetas">
+        <article class="panel integrante">
+          <img src="img/Fotos_Equipo/Salazar.jpg" alt="" loading="lazy">
+          <h2>Salazar Avila Javier Anthony</h2>
+          <p>Se encargó de las animaciones y adaptaciones a otras plataformas.</p>
+        </article>
+
+        <article class="panel integrante">
+          <img src="img/Fotos_Equipo/Tito.jpg" alt="" loading="lazy">
+          <h2>Tito Gutierrez Rafael Emilio</h2>
+          <p>Se encargó del diseño para celular (Responsive).</p>
+        </article>
+
+        <article class="panel integrante">
+          <img src="img/Fotos_Equipo/Gonzales.jpg" alt="" loading="lazy">
+          <h2>González Salcedo Jerela</h2>
+          <p>Se encargó del diseño de 'Nosotros' y 'Contacto'.</p>
+        </article>
+
+        <article class="panel integrante">
+          <img src="img/Fotos_Equipo/Jairo.jpg" alt="" loading="lazy">
+          <h2>Marchand Martinez Jairo</h2>
+          <p>Se encargó de la portada, nombres, precios y diseños de productos.</p>
+        </article>
+
+        <article class="panel integrante">
+          <img src="img/Fotos_Equipo/Sara.jpg" alt="" loading="lazy">
+          <h2>Flores Saenz Sara Salome</h2>
+          <p>Se encargó del diseño Frontend general.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <!-- Pie de página -->
+  <footer class="pie">
+    <div class="contenedor pie-columnas">
+      <div>
+        <h2>Horario</h2>
+        <p>8:00 a.m. – 5:00 p.m.</p>
+      </div>
+
+      <div>
+        <h2>Contacto</h2>
+        <p>
+          <a href="mailto:avilamotors.taller1@gmail.com">avilamotors.taller1@gmail.com</a><br>
+          Jr. Intermedio Mz. Q1 lote 4, Urb. Mariscal Cáceres, San Juan de Lurigancho
+        </p>
+      </div>
+
+      <div>
+        <h2>Síguenos</h2>
+        <p class="redes">
+          <a href="https://www.facebook.com/share/1FY2UwHCfM/" target="_blank" rel="noopener" aria-label="Facebook">
+            <i class="fa-brands fa-facebook"></i>
+          </a>
+          <a href="https://www.tiktok.com/@avilamotors_" target="_blank" rel="noopener" aria-label="TikTok">
+            <i class="fa-brands fa-tiktok"></i>
+          </a>
+          <a href="https://www.instagram.com/avilamotorsperu?igsh=aDVmYWh1dXBrdjA3" target="_blank" rel="noopener" aria-label="Instagram">
+            <i class="fa-brands fa-instagram"></i>
+          </a>
+        </p>
+      </div>
+
+      <p class="derechos">© 2025 Ávila Motors · Grupo DEW N°1 · <a href="login.html">Iniciar sesión</a></p>
+    </div>
   </footer>
 
-  <!-- Archivo JS -->
-
-   <script src="js/anima.js"></script>
+  <script src="js/menu.js"></script>
+  <script src="js/animaciones.js"></script>
 </body>
 </html>

@@ -1,103 +1,130 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Ávila Motors - Iniciar Sesión</title>
-
-  <!-- Íconos -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-
-  <!-- Archivo CSS -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ávila Motors</title>
+  <link rel="icon" href="img/Kratos.png">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600&amp;family=Barlow+Condensed:wght@700&amp;display=swap">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+  <a class="saltar-contenido" href="#contenido">Saltar al contenido</a>
 
-  <!-- ======== NAVBAR SUPERIOR ======== -->
-  <header>
-    <div class="logo">
-      <img src="img/Kratos.png" alt="Ávila Motors Logo">
-    </div>
+  <!-- Encabezado -->
+  <header class="encabezado">
+    <div class="contenedor encabezado-barra">
+      <a class="logo" href="index.html">
+        <img src="img/Kratos.png" alt="Ávila Motors, inicio">
+      </a>
 
-    <nav>
-      <ul>
-        <li><a href="inicio.html">Inicio</a></li>
-        <li><a href="nosotros.html">Nosotros</a></li>
-        <li><a href="servicios1.html">Servicios</a></li>
-        <li><a href="productos1.html">Productos</a></li>
-        <li><a href="contacto.html">Contáctenos</a></li>
-        <li><a href="equipo.html">Equipo</a></li>
-      </ul>
-    </nav>
+      <button class="menu-boton" type="button" aria-controls="menu" aria-expanded="false" aria-label="Abrir menú">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
 
-    <div class="whatsapp">
-      
-      <a href="https://wa.me/51950635988" target="_blank"><i class="fa-brands fa-whatsapp"></i></a>
-      <span>Agenda tu cita</span>
+      <nav class="menu" id="menu" aria-label="Principal">
+        <ul>
+          <li><a href="index.html" aria-current="page">Inicio</a></li>
+          <li><a href="nosotros.html">Nosotros</a></li>
+          <li><a href="servicios1.html">Servicios</a></li>
+          <li><a href="productos1.html">Productos</a></li>
+          <li><a href="contacto.html">Contáctenos</a></li>
+          <li><a href="equipo.html">Equipo</a></li>
+        </ul>
+        <a class="boton" href="https://wa.me/51950635988" target="_blank" rel="noopener">
+          <i class="fa-brands fa-whatsapp"></i> Agenda tu cita
+        </a>
+      </nav>
     </div>
   </header>
 
-  <!-- ======== SECCIÓN DE LOGIN ======== -->
-  <video class="video-background" autoplay muted loop>
-    <source src="videos/animacion1.mp4" type="video/mp4">
-    Tu navegador no soporta videos HTML5.
-  </video>
-  <br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-    <div class="overlay">
-      <h1>Iniciar sesión</h1>
- 
-      <div class="input-box">
-        <i class="fa-brands fa-google"></i>
-        <input type="text" placeholder="Correo electrónico">
+  <!-- Contenido -->
+  <main id="contenido">
+    <section class="carrusel" aria-label="Destacados">
+      <div class="diapositiva activa">
+        <video src="videos/animacion2.mp4" loop muted playsinline preload="auto"></video>
+        <div class="contenedor">
+          <h1>Bienvenido a Ávila Motors</h1>
+          <a class="boton" href="nosotros.html">Conócenos</a>
+        </div>
       </div>
 
-      <div class="input-box">
-        <i class="fa-solid fa-lock"></i>
-        <input type="password" placeholder="Contraseña">
+      <div class="diapositiva">
+        <video src="videos/video3.mp4" loop muted playsinline preload="none"></video>
+        <div class="contenedor">
+          <h2>Servicio de mecánica de motores</h2>
+          <a class="boton" href="servicios1.html">Ver servicio</a>
+        </div>
       </div>
 
-      <button class="login-btn">conectar</button>
-    </div>
-  </section>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
+      <div class="diapositiva">
+        <video class="video-vertical" src="videos/video4.mp4" loop muted playsinline preload="none"></video>
+        <div class="contenedor">
+          <h2>Servicio de afinamiento electrónico</h2>
+          <a class="boton" href="servicios2.html">Ver servicio</a>
+        </div>
+      </div>
 
-  <!-- ======== REDES SOCIALES ======== -->
-  <section class="social-section">
-    <div class="social">
-      <a href="https://www.facebook.com/share/1FY2UwHCfM/"><i class="fa-brands fa-facebook"></i></a>
-      <a href="https://www.tiktok.com/@avilamotors_"><i class="fa-brands fa-tiktok"></i></a>
-      <a href="https://www.instagram.com/avilamotorsperu?igsh=aDVmYWh1dXBrdjA3"><i class="fa-brands fa-instagram"></i></a>
-    </div>
-    <p>Avila Motors oficial</p>
-        <p>Horario:</p>
-    <p>8:00 AM-5:00 PM</p>
-  </section>
+      <div class="diapositiva">
+        <video class="video-vertical" src="videos/video5.mp4" loop muted playsinline preload="none"></video>
+        <div class="contenedor">
+          <h2>Diagnóstico electrónico</h2>
+          <a class="boton" href="servicios3.html">Ver servicio</a>
+        </div>
+      </div>
 
-  <!-- ======== FOOTER ======== -->
-  <footer>
-    <p>contactenos: <a href="mailto:avilamotors.taller1@gmail.com">avilamotors.taller1@gmail.com</a></p>
-    <p>ubicacion: URB. Mariscal Cáceres 7 de Intermedio Mz.Q1 lote 4</p>
-    <p>© 2025 Ávila Motors<br>Grupo DEW N°1</p>
+      <div class="diapositiva">
+        <video src="videos/animacion4.mp4" loop muted playsinline preload="none"></video>
+        <div class="contenedor">
+          <h2>Nuestro equipo profesional</h2>
+          <a class="boton" href="equipo.html">Conócenos</a>
+        </div>
+      </div>
+
+      <!-- Los botones los crea js/carrusel.js -->
+      <div class="indicadores"></div>
+    </section>
+  </main>
+
+  <!-- Pie de página -->
+  <footer class="pie">
+    <div class="contenedor pie-columnas">
+      <div>
+        <h2>Horario</h2>
+        <p>8:00 a.m. – 5:00 p.m.</p>
+      </div>
+
+      <div>
+        <h2>Contacto</h2>
+        <p>
+          <a href="mailto:avilamotors.taller1@gmail.com">avilamotors.taller1@gmail.com</a><br>
+          Jr. Intermedio Mz. Q1 lote 4, Urb. Mariscal Cáceres, San Juan de Lurigancho
+        </p>
+      </div>
+
+      <div>
+        <h2>Síguenos</h2>
+        <p class="redes">
+          <a href="https://www.facebook.com/share/1FY2UwHCfM/" target="_blank" rel="noopener" aria-label="Facebook">
+            <i class="fa-brands fa-facebook"></i>
+          </a>
+          <a href="https://www.tiktok.com/@avilamotors_" target="_blank" rel="noopener" aria-label="TikTok">
+            <i class="fa-brands fa-tiktok"></i>
+          </a>
+          <a href="https://www.instagram.com/avilamotorsperu?igsh=aDVmYWh1dXBrdjA3" target="_blank" rel="noopener" aria-label="Instagram">
+            <i class="fa-brands fa-instagram"></i>
+          </a>
+        </p>
+      </div>
+
+      <p class="derechos">© 2025 Ávila Motors · Grupo DEW N°1 · <a href="login.html">Iniciar sesión</a></p>
+    </div>
   </footer>
 
-  <!-- Archivo JS -->
-  <script src="js/anima.js"></script>
+  <script src="js/menu.js"></script>
+  <script src="js/carrusel.js"></script>
 </body>
 </html>

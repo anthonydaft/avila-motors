@@ -1,0 +1,263 @@
+/* Ávila Motors - Estilos del minijuego (juego.html) */
+
+.juego-marco {
+  max-width: 860px;
+  margin: 1.5rem auto 0;
+  overflow: hidden;
+  scroll-margin-top: calc(var(--alto-encabezado) + 0.75rem);
+  background: #0b0c10;
+  border: 1px solid var(--color-borde);
+  border-radius: var(--radio);
+}
+
+/* El ancho depende también del alto, para que la pista y los botones entren sin bajar */
+.juego-pantalla {
+  position: relative;
+  max-width: max(300px, calc((var(--alto-pantalla) - 6rem) * 320 / 224));
+  margin-inline: auto;
+}
+
+.juego-pantalla canvas {
+  display: block;
+  width: 100%;
+  aspect-ratio: 320 / 224;
+  outline: 0;
+  image-rendering: pixelated;
+}
+
+/* Menú y resultado, encima de la pantalla */
+.juego-capa {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  padding: 0.75rem;
+  overflow-y: auto;
+  background: rgb(8 9 14 / 72%);
+}
+
+.juego-capa[hidden] {
+  display: none;
+}
+
+.juego-capa h2,
+.juego-puntos {
+  margin: 0;
+  color: #ffe37a;
+  font: 400 clamp(0.8rem, 3vw, 1.3rem) / 1.5 "Press Start 2P", monospace;
+}
+
+.juego-capa p {
+  margin: 0;
+}
+
+.juego-record {
+  color: var(--color-texto-suave);
+}
+
+.juego-acciones {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.75rem;
+}
+
+.boton-gris {
+  background: #3a4048;
+}
+
+.garaje {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.5rem;
+  width: 100%;
+  max-width: 640px;
+}
+
+.auto-opcion {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 0.25rem;
+  padding: 0.6rem 0.25rem;
+  background: rgb(27 31 35 / 85%);
+  border: 2px solid var(--color-borde);
+  border-radius: var(--radio);
+  font-size: clamp(0.7rem, 2.4vw, 0.95rem);
+  line-height: 1.2;
+  text-align: center;
+  cursor: pointer;
+}
+
+.auto-opcion:has(:checked) {
+  border-color: #ffe37a;
+}
+
+.auto-opcion:has(:focus-visible) {
+  outline: 3px solid #fff;
+}
+
+.auto-opcion input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: 0;
+  opacity: 0;
+}
+
+.auto-opcion canvas {
+  width: min(80%, 136px);
+  aspect-ratio: auto;
+}
+
+.auto-opcion span {
+  color: var(--color-texto-suave);
+}
+
+@media (max-width: 480px) {
+  .juego-capa {
+    gap: 0.4rem;
+    padding: 0.4rem;
+  }
+
+  .auto-opcion {
+    padding-block: 0.3rem;
+  }
+}
+
+/* Botones de abajo */
+.juego-opciones {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.6rem;
+}
+
+.juego-opciones button {
+  min-height: 44px;
+  padding: 0.4rem 0.9rem;
+  background: var(--color-superficie);
+  border: 1px solid var(--color-borde);
+  border-radius: var(--radio);
+  color: var(--color-texto);
+  font: 600 0.95rem var(--fuente-texto);
+  cursor: pointer;
+}
+
+.juego-opciones button[hidden] {
+  display: none;
+}
+
+.juego-ayuda {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem 1.25rem;
+  margin: 1.25rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.juego-ayuda kbd {
+  padding: 0.1rem 0.45rem;
+  background: var(--color-superficie);
+  border: 1px solid var(--color-borde);
+  border-radius: 4px;
+}
+
+/* Controles táctiles */
+.juego-tactil {
+  display: none;
+}
+
+@media (pointer: coarse) {
+  .juego-tactil {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 0.5rem;
+    padding: 0.6rem 0.6rem 0;
+  }
+
+  .juego-ayuda {
+    display: none;
+  }
+}
+
+.juego-tactil button {
+  height: 84px;
+  background: var(--color-superficie);
+  border: 1px solid var(--color-borde);
+  border-radius: 14px;
+  color: #fff;
+  font: 600 1rem var(--fuente-texto);
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.juego-tactil i {
+  font-size: 2.4rem;
+  pointer-events: none;
+}
+
+.juego-tactil [data-control="turbo"] {
+  background: var(--color-rojo);
+}
+
+.juego-tactil .pulsado {
+  filter: brightness(1.5);
+}
+
+/* Pantalla completa: el juego ocupa todo lo que puede sin deformarse */
+.juego-marco:fullscreen {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  max-width: none;
+  border: 0;
+  border-radius: 0;
+}
+
+.juego-marco:fullscreen .juego-pantalla {
+  max-width: none;
+  width: min(100%, calc((100dvh - 70px) * 320 / 224));
+  margin-inline: auto;
+}
+
+/* Celular echado en pantalla completa: los controles van sobre los costados */
+@media (pointer: coarse) and (orientation: landscape) {
+  .juego-marco:fullscreen .juego-pantalla {
+    width: calc(100dvh * 320 / 224);
+  }
+
+  .juego-marco:fullscreen .juego-opciones {
+    display: none;
+  }
+
+  .juego-marco:fullscreen .juego-tactil {
+    position: absolute;
+    inset: auto 0 1rem;
+    grid-template-columns: 90px 90px 1fr 90px 90px;
+    opacity: 0.75;
+  }
+
+  .juego-marco:fullscreen [data-control="frenar"] {
+    grid-column: 4;
+  }
+}
+
+/* Ruta secreta de las ciudades destruidas */
+.juego-marco.en-ruinas {
+  border-color: #e0621c;
+  box-shadow: 0 0 40px rgb(224 80 20 / 35%);
+}
+
+.en-ruinas .juego-capa h2 {
+  color: #ff8a3c;
+}

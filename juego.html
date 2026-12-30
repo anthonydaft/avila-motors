@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ávila Motors - Ávila Racer</title>
+  <link rel="icon" href="img/Kratos.png">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600&amp;family=Barlow+Condensed:wght@700&amp;family=Press+Start+2P&amp;display=swap">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/juego.css">
+</head>
+<body>
+  <a class="saltar-contenido" href="#contenido">Saltar al contenido</a>
+
+  <!-- Fondo -->
+  <div class="fondo" aria-hidden="true">
+    <video class="video-auto" src="videos/autos/taxi.mp4" muted playsinline preload="auto"></video>
+  </div>
+
+  <!-- Encabezado -->
+  <header class="encabezado">
+    <div class="contenedor encabezado-barra">
+      <a class="logo" href="index.html">
+        <img src="img/Kratos.png" alt="Ávila Motors, inicio">
+      </a>
+
+      <button class="menu-boton" type="button" aria-controls="menu" aria-expanded="false" aria-label="Abrir menú">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="menu" id="menu" aria-label="Principal">
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="nosotros.html">Nosotros</a></li>
+          <li><a href="servicios1.html">Servicios</a></li>
+          <li><a href="productos1.html">Productos</a></li>
+          <li><a href="contacto.html">Contáctenos</a></li>
+          <li><a href="equipo.html">Equipo</a></li>
+          <li><a href="juego.html" aria-current="page">Juego</a></li>
+        </ul>
+        <a class="boton" href="https://wa.me/51950635988" target="_blank" rel="noopener">
+          <i class="fa-brands fa-whatsapp"></i> Agenda tu cita
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Contenido -->
+  <main id="contenido">
+    <section class="contenedor seccion juego">
+      <h1>Ávila Racer</h1>
+      <p id="lemaJuego">Cruza el Perú contra el reloj y llega al taller antes de que se acabe el tiempo.</p>
+
+      <div class="juego-marco" id="marcoJuego">
+        <div class="juego-pantalla">
+          <canvas id="pantallaJuego" width="320" height="224" tabindex="-1" role="img" aria-label="Carrera de autos vista desde atrás"></canvas>
+
+          <div class="juego-capa" id="menuJuego">
+            <h2 id="tituloMenu">Elige tu auto</h2>
+            <div class="garaje" id="garaje" role="radiogroup" aria-label="Auto"></div>
+            <button class="boton" id="arrancar" type="button">Arrancar</button>
+            <p class="juego-record" id="recordMenu"></p>
+          </div>
+
+          <div class="juego-capa" id="finalJuego" hidden>
+            <h2 id="tituloFinal"></h2>
+            <p id="textoFinal"></p>
+            <p class="juego-puntos" id="puntosFinal"></p>
+            <p class="juego-record" id="recordFinal"></p>
+            <div class="juego-acciones">
+              <button class="boton" id="otraVez" type="button">Otra vez</button>
+              <button class="boton boton-gris" id="cambiarAuto" type="button">Cambiar auto</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Controles para pantallas táctiles: el auto acelera solo -->
+        <div class="juego-tactil">
+          <button type="button" data-control="izquierda" aria-label="Izquierda"><i class="fa-solid fa-caret-left"></i></button>
+          <button type="button" data-control="derecha" aria-label="Derecha"><i class="fa-solid fa-caret-right"></i></button>
+          <button type="button" data-control="frenar">Freno</button>
+          <button type="button" data-control="turbo">Turbo</button>
+        </div>
+
+        <div class="juego-opciones">
+          <button type="button" id="botonRuta" hidden></button>
+          <button type="button" id="botonRadio"></button>
+          <button type="button" id="botonSonido"></button>
+          <button type="button" id="botonTresD"></button>
+          <button type="button" id="botonPausa">Pausa</button>
+          <button type="button" id="botonCompleta">Pantalla completa</button>
+        </div>
+      </div>
+
+      <ul class="juego-ayuda">
+        <li><kbd>←</kbd> <kbd>→</kbd> girar</li>
+        <li><kbd>↑</kbd> acelerar</li>
+        <li><kbd>↓</kbd> frenar</li>
+        <li><kbd>Espacio</kbd> turbo</li>
+        <li><kbd>M</kbd> radio</li>
+        <li><kbd>3</kbd> modo 3D (lentes rojo y celeste)</li>
+        <li><kbd>P</kbd> pausa</li>
+      </ul>
+    </section>
+  </main>
+
+  <!-- Pie de página -->
+  <footer class="pie">
+    <div class="contenedor pie-columnas">
+      <div>
+        <h2>Horario</h2>
+        <p>8:00 a.m. – 5:00 p.m.</p>
+      </div>
+
+      <div>
+        <h2>Contacto</h2>
+        <p>
+          <a href="mailto:avilamotors.taller1@gmail.com">avilamotors.taller1@gmail.com</a><br>
+          Jr. Intermedio Mz. Q1 lote 4, Urb. Mariscal Cáceres, San Juan de Lurigancho
+        </p>
+      </div>
+
+      <div>
+        <h2>Síguenos</h2>
+        <p class="redes">
+          <a href="https://www.facebook.com/share/1FY2UwHCfM/" target="_blank" rel="noopener" aria-label="Facebook">
+            <i class="fa-brands fa-facebook"></i>
+          </a>
+          <a href="https://www.tiktok.com/@avilamotors_" target="_blank" rel="noopener" aria-label="TikTok">
+            <i class="fa-brands fa-tiktok"></i>
+          </a>
+          <a href="https://www.instagram.com/avilamotorsperu?igsh=aDVmYWh1dXBrdjA3" target="_blank" rel="noopener" aria-label="Instagram">
+            <i class="fa-brands fa-instagram"></i>
+          </a>
+        </p>
+      </div>
+
+      <p class="derechos">© 2025-2026 Ávila Motors · Grupo DEW N°1 · Todos los derechos reservados · <a href="login.html">Iniciar sesión</a></p>
+    </div>
+  </footer>
+
+  <script src="js/menu.js"></script>
+  <script src="js/autos.js"></script>
+  <script src="js/whatsapp.js"></script>
+  <script src="js/animaciones.js"></script>
+  <script src="js/juego/pista.js"></script>
+  <script src="js/juego/enclave.js"></script>
+  <script src="js/juego/dibujos.js"></script>
+  <script src="js/juego/sonido.js"></script>
+  <script src="js/juego/juego.js"></script>
+</body>
+</html>

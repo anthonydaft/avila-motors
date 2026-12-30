@@ -12,6 +12,7 @@ Página web del taller Ávila Motors, hecha con HTML, CSS y JavaScript por el Gr
 | `nosotros.html`, `equipo.html`, `contacto.html` | Páginas informativas |
 | `servicios1.html` a `servicios4.html` | Un servicio por página |
 | `productos1.html`, `productos2.html` | Catálogo |
+| `juego.html` | Ávila Racer, minijuego de carreras (código en `js/juego/`, estilos en `css/juego.css`) |
 | `login.html` | Inicio de sesión (solo visual, sin servidor) |
 | `css/style.css` | Estilos, con un índice al comienzo |
 | `js/` | Un archivo por función: menú, carrusel, productos, contacto, etc. |
@@ -26,6 +27,12 @@ python -m http.server 5501
 ```
 
 Luego abra http://localhost:5501
+
+## Ruta secreta de Ávila Racer
+
+Si el visitante pasó antes por la [Terminal del Enclave](https://github.com/anthonydaft/terminal-enclave) con el mismo navegador, el juego cambia a cinco ciudades destruidas. Las dos webs están en `anthonydaft.github.io`, así que comparten `localStorage`: el Enclave guarda la clave `enclave_marca` y `js/juego/enclave.js` la lee. No se envía nada a ningún servidor.
+
+Para probarlo en local, las dos webs deben abrirse desde el mismo servidor y puerto.
 
 ## Derechos de autor
 

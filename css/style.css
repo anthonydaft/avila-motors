@@ -410,8 +410,9 @@ a {
   visibility: visible;
 }
 
+/* Fijo como .fondo, para que también se vea detrás del pie de página */
 .diapositiva video {
-  position: absolute;
+  position: fixed;
   inset: 0;
   z-index: -2;
   width: 100%;
@@ -423,10 +424,10 @@ a {
 /* Sombra sobre el video para que el texto se lea bien */
 .diapositiva::after {
   content: "";
-  position: absolute;
+  position: fixed;
   inset: 0;
   z-index: -1;
-  background: linear-gradient(#0006, #000b);
+  background: #0007;
 }
 
 .diapositiva .contenedor {
@@ -440,6 +441,7 @@ a {
   max-width: 14ch;
   margin-bottom: 1.25rem;
   font-size: clamp(2.2rem, 8vw, 5rem);
+  text-shadow: 0 2px 12px #000;
 }
 
 .diapositiva.activa h1,
@@ -726,6 +728,7 @@ textarea {
    ========================================================================== */
 
 .pie {
+  position: relative;
   padding-block: 2rem;
   background: #101214e0;
   border-top: 1px solid var(--color-borde);

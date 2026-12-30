@@ -1,10 +1,9 @@
-// Carrusel de la página de inicio
+// Carrusel de la página de inicio (necesita js/autos.js)
 
 const SEGUNDOS_POR_DIAPOSITIVA = 6;
 
 const diapositivas = document.querySelectorAll(".diapositiva");
 const contenedorIndicadores = document.querySelector(".indicadores");
-const carruselSinMovimiento = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
 let posicionActual = 0;
 let temporizador;
@@ -36,10 +35,10 @@ function mostrarDiapositiva(posicion) {
     }
 
     // Solo se reproduce el video visible
-    if (esActual && !carruselSinMovimiento) {
-      video.play().catch(() => {
-        // El navegador puede bloquear la reproducción automática
-      });
+    if (esActual && esAuto(video)) {
+      estacionarAuto(video);
+    } else if (esActual && !sinMovimiento) {
+      reproducir(video);
     } else {
       video.pause();
     }
@@ -48,15 +47,43 @@ function mostrarDiapositiva(posicion) {
   programarSiguiente();
 }
 
+function esAuto(video) {
+  return video.classList.contains("video-auto");
+}
+
+// Durante un cambio de página, la salida del auto la controla js/autos.js
+function cambiandoPagina() {
+  return document.body.classList.contains("cambiando-pagina");
+}
+
 function programarSiguiente() {
   clearTimeout(temporizador);
 
-  if (carruselSinMovimiento) {
+  if (!sinMovimiento) {
+    temporizador = setTimeout(pasarASiguiente, SEGUNDOS_POR_DIAPOSITIVA * 1000);
+  }
+}
+
+function pasarASiguiente() {
+  if (cambiandoPagina()) {
     return;
   }
 
-  const siguiente = (posicionActual + 1) % diapositivas.length;
-  temporizador = setTimeout(() => mostrarDiapositiva(siguiente), SEGUNDOS_POR_DIAPOSITIVA * 1000);
+  const anterior = posicionActual;
+  const video = diapositivas[anterior].querySelector("video");
+  const siguiente = (anterior + 1) % diapositivas.length;
+
+  if (!esAuto(video)) {
+    mostrarDiapositiva(siguiente);
+    return;
+  }
+
+  // El auto sale antes de cambiar, salvo que ya se haya elegido otra diapositiva
+  sacarAuto(video, () => {
+    if (posicionActual === anterior && video.dataset.saliendo && !cambiandoPagina()) {
+      mostrarDiapositiva(siguiente);
+    }
+  });
 }
 
 mostrarDiapositiva(0);

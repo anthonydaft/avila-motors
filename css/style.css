@@ -44,7 +44,7 @@
 }
 
 html {
-  background: var(--color-fondo);
+  background: #000;
 }
 
 body {
@@ -311,6 +311,38 @@ a {
   .diapositiva .video-vertical {
     object-fit: contain;
   }
+}
+
+/* Autos: en celulares se ven completos en lugar de recortarse */
+@media (max-aspect-ratio: 1/1) {
+  .fondo .video-auto,
+  .diapositiva .video-auto {
+    object-fit: contain;
+    transform: scale(1.5);
+  }
+}
+
+/* Al cambiar de página se oculta el contenido para ver salir al auto */
+.fondo::after,
+.diapositiva::after,
+.portada,
+.seccion,
+.formulario-acceso,
+.diapositiva .contenedor,
+.indicadores,
+.pie {
+  transition: opacity 0.3s;
+}
+
+.cambiando-pagina .fondo::after,
+.cambiando-pagina .diapositiva::after,
+.cambiando-pagina .portada,
+.cambiando-pagina .seccion,
+.cambiando-pagina .formulario-acceso,
+.cambiando-pagina .diapositiva .contenedor,
+.cambiando-pagina .indicadores,
+.cambiando-pagina .pie {
+  opacity: 0;
 }
 
 .portada {

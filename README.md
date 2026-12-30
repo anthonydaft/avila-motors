@@ -31,4 +31,4 @@ Luego abra http://localhost:5501
 
 © 2025-2026 Grupo DEW N°1. **Todos los derechos reservados.**
 
-El código se publica solo para consulta. No se permite copiarlo, modificarlo, redistribuirlo ni usarlo con fines comerciales sin autorización escrita de los autores. Ver [LICENSE](LICENSE).
+Esta web es una obra propia de sus autores: el código, el diseño, los textos, las animaciones, los videos y las fotos del taller. No se permite copiarla, modificarla, redistribuirla ni usarla con fines comerciales sin autorización escrita. Solo son de terceros las fotos de catálogo y marcas de los productos, las fuentes y los íconos. Ver [LICENSE](LICENSE).

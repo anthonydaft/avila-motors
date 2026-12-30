@@ -26,3 +26,9 @@ python -m http.server 5501
 ```
 
 Luego abra http://localhost:5501
+
+## Derechos de autor
+
+© 2025-2026 Grupo DEW N°1. **Todos los derechos reservados.**
+
+El código se publica solo para consulta. No se permite copiarlo, modificarlo, redistribuirlo ni usarlo con fines comerciales sin autorización escrita de los autores. Ver [LICENSE](LICENSE).
